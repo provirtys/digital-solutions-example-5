@@ -1,0 +1,8 @@
+
+{
+  "name": "MetalTech Solutions - Industrial Equipment Supplier",
+  "description": "A professional landing page and catalog for a metalworking machinery and tooling supplier, featuring an AI-driven technical consultant powered by Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
